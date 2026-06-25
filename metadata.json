@@ -1,0 +1,6 @@
+{
+  "name": "E-commerce Data Analyst Dashboard",
+  "description": "An interactive, single-view analytical dashboard containing executive summaries, revenue reports, customer behavioral insights, product performance, trends, and business recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
